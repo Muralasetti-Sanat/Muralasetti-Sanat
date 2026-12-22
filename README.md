@@ -4,7 +4,7 @@ I'm an MSc Business Analytics student at Queen's University Belfast, with a back
 
 ## Featured project
 
-**Predicting adverse events in FDA medical device reports** (R)
+**[Predicting adverse events in FDA medical device reports](https://github.com/Muralasetti-Sanat/fda-medical-device-adverse-events)** (R)
 I cleaned 60,000 device reports, tested eight hypotheses and built an interpretable model. It reached an AUC of 0.862 on unseen data.
 
 ## Tools
