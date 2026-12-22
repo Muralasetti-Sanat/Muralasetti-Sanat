@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sanat
 
-<!--
-**Muralasetti-Sanat/Muralasetti-Sanat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc Business Analytics student at Queen's University Belfast, with a background in Electronics and Instrumentation Engineering. I like taking messy data all the way to a working model or dashboard.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Predicting adverse events in FDA medical device reports** (R)
+I cleaned 60,000 device reports, tested eight hypotheses and built an interpretable model. It reached an AUC of 0.862 on unseen data.
+
+## Tools
+
+- **Languages:** Python, R, SQL (in Microsoft Access)
+- **Dashboards and analytics:** Power BI, Tableau, KNIME
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mss-sanat/)
